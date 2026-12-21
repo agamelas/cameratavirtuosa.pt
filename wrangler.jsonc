@@ -1,0 +1,6 @@
+{
+  // Worker "dawn-term-2426" serve o site cameratavirtuosa.pt só com ficheiros estáticos.
+  "name": "dawn-term-2426",
+  "compatibility_date": "2026-10-14",
+  "assets": { "directory": "./public" }
+}

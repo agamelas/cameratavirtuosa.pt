@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Camerata Virtuosa</title>
+<meta name="description" content="Camerata Virtuosa, Camerata Jovem. Jovens músicos, professores e artistas a fazer música com qualidade e ao serviço da comunidade.">
+<meta name="theme-color" content="#EFE9D8">
+<meta property="og:title" content="Camerata Virtuosa">
+<meta property="og:description" content="Jovens músicos, professores e artistas a fazer música ao serviço da comunidade.">
+<meta property="og:image" content="fotos/og.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/montserrat-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+
+<header class="topo" id="topo">
+  <div class="topo__in">
+    <a class="marca" href="#inicio" aria-label="Camerata Virtuosa, voltar ao início">
+      <span class="marca__txt">Camerata Virtu<span class="marca__o" aria-hidden="true"></span>sa</span>
+    </a>
+    <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu" type="button">
+      <span class="menu-btn__linhas" aria-hidden="true"></span><span class="menu-btn__txt">Menu</span>
+    </button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#concertos">Concertos</a></li>
+        <li><a href="#convidados">Convidados</a></li>
+        <li><a href="#videos">Vídeos</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#contactos" class="menu__cta">Convidar a Camerata</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- HERO -->
+  <section class="hero" id="inicio" aria-label="Apresentação">
+    <div class="hero__foto" id="hero-fotos">
+      <img class="ativa" src="fotos/hero-lavra.jpg" alt="A Camerata Virtuosa a tocar sob a luz do palco no concerto de estreia, em Lavra" data-legenda="Concerto de estreia, Lavra, 2024" width="2544" height="1372" fetchpriority="high" style="--pos:50% 60%;--pos-m:24% 50%">
+      <img src="fotos/hero.jpg" alt="A Camerata Virtuosa a tocar no concerto solidário no IPO do Porto, com o público na plateia" data-legenda="IPO do Porto, 2025" decoding="async" width="2090" height="1014" style="--pos:50% 20%">
+      <img src="fotos/lavra/024-g.jpg" alt="A Camerata Virtuosa no concerto de estreia, em Lavra" data-legenda="Concerto de estreia, Lavra, 2024" width="1600" height="1066" decoding="async" style="--pos:50% 80%">
+      <img src="fotos/festagro/017-g.jpg" alt="A Camerata Virtuosa ao ar livre na Festagro" data-legenda="Festagro, 2025" width="1600" height="1046" decoding="async" style="--pos:50% 65%">
+      <img src="fotos/aladi/007-g.jpg" alt="A Camerata Virtuosa em palco na ALADI" data-legenda="ALADI, 2026" width="1600" height="1067" decoding="async" style="--pos:50% 70%">
+    </div>
+    <div class="hero__veu" aria-hidden="true"></div>
+    <div class="hero__controlo">
+      <span class="hero__legenda" id="hero-legenda" aria-live="polite">Concerto de estreia, Lavra, 2024</span>
+      <button class="hero__pausa" id="hero-pausa" type="button" aria-pressed="false" aria-label="Pausar a passagem de fotografias"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pausa" d="M9 6v12M15 6v12"/><path class="i-play" d="M8 5.5v13l11-6.5z"/></svg></button>
+    </div>
+    <div class="hero__in">
+      <h1 class="logo" aria-label="Camerata Virtuosa, Camerata Jovem">
+        <span class="logo__l1" aria-hidden="true">Camerata</span>
+        <span class="logo__l2" aria-hidden="true">Virtu<span class="logo__o"></span>sa</span>
+        <span class="logo__jovem" aria-hidden="true">Camerata Jovem</span>
+      </h1>
+      <div class="hero__lado">
+      <p class="hero__frase">Jovens músicos, professores e artistas no mesmo palco, a fazer música ao serviço da comunidade.</p>
+      <div class="hero__acoes">
+        <a class="btn btn--claro" href="#concertos">Ver concertos</a>
+        <a class="btn btn--linha" href="#contactos">Convidar a Camerata</a>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="in sobre__grelha">
+      <div class="sobre__texto">
+        <h2 class="titulo">A nossa história</h2>
+        <p class="destaque">A Camerata Virtuosa nasceu da vontade de juntar jovens músicos, professores e artistas em torno de um propósito comum: fazer música com qualidade, proporcionar experiências de palco marcantes e colocar a arte ao serviço da comunidade.</p>
+        <div class="prosa">
+          <p>Fundada por André Gamelas, professor fundador da Associação Cultural Notáveis Talentos, a Camerata realizou o seu primeiro concerto em 2024, no Auditório Mário Rodrigues Pereira, em Lavra.</p>
+          <p>Desde o início, o projeto mantém uma estreita relação com a Associação Cultural Notáveis Talentos e conta com o apoio e a parceria da Escola de Música de Lavra, bem como com a colaboração próxima do violinista Tiago Moreira, que tem contribuído para o desenvolvimento artístico da Camerata, reforçando os diferentes naipes durante ensaios e concertos.</p>
+          <p>Mais do que um agrupamento musical, a Camerata Virtuosa procura ser um espaço de formação, partilha, crescimento artístico e compromisso social. Um projeto onde diferentes gerações se encontram e onde os jovens músicos têm a oportunidade de crescer em palco.</p>
+        </div>
+      </div>
+      <figure class="sobre__foto">
+        <img src="fotos/sobre.jpg" alt="Jovem violinista da Camerata Virtuosa, concentrado, a tocar em concerto" loading="lazy" width="1116" height="1682">
+      </figure>
+    </div>
+
+    <div class="in mvv">
+      <div class="mvv__bloco">
+        <h3>Missão</h3>
+        <p>Fazer música com qualidade, proporcionar experiências de palco marcantes e colocar a arte ao serviço da comunidade.</p>
+      </div>
+      <div class="mvv__bloco">
+        <h3>Visão</h3>
+        <p>Ser um lugar de encontro entre gerações, onde a música se torna uma força viva de criação de comunidade.</p>
+      </div>
+      <div class="mvv__bloco mvv__bloco--valores">
+        <h3>Valores</h3>
+        <ul class="valores">
+          <li>Qualidade artística</li>
+          <li>Formação</li>
+          <li>Partilha</li>
+          <li>Compromisso social</li>
+          <li>Encontro de gerações</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONCERTOS -->
+  <section class="concertos" id="concertos">
+    <div class="in">
+      <h2 class="titulo">Concertos</h2>
+      <p class="intro">Da estreia em Lavra aos palcos de instituições que nos abriram as portas. Cada concerto é também uma forma de aproximar a música das pessoas.</p>
+    </div>
+    <ol class="in percurso" id="percurso"><!-- preenchido por app.js a partir de dados.js --></ol>
+  </section>
+
+  <!-- SOLIDARIEDADE -->
+  <section class="solidario" aria-labelledby="solidario-t">
+    <div class="solidario__foto"><img src="fotos/solidario.jpg" alt="Duas jovens violinistas sorriem durante o concerto solidário no IPO do Porto" loading="lazy" width="1000" height="1500"></div>
+    <div class="solidario__texto">
+      <h2 id="solidario-t" class="titulo">A música ao serviço da comunidade</h2>
+      <p>A dimensão solidária ocupa um lugar central na identidade do projeto. Muitos dos concertos são pensados não apenas como momentos artísticos, mas também como oportunidades de aproximação à comunidade, apoio a instituições e valorização do papel transformador da música.</p>
+    </div>
+  </section>
+
+  <!-- VÍDEOS -->
+  <section class="videos" id="videos">
+    <div class="in">
+      <h2 class="titulo">Vídeos</h2>
+      <div class="videos__grelha">
+        <figure class="video video--yt" id="video-yt">
+          <button class="video__capa" type="button" data-yt="kcu8wCqIHWQ" aria-label="Reproduzir o vídeo Besame Mucho">
+            <img src="fotos/video-besame.jpg" alt="" loading="lazy" width="1280" height="720">
+            <span class="video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+          </button>
+          <figcaption>
+            <span class="video__titulo">Besame Mucho</span>
+            <span class="video__info">Camerata Virtuosa com Telem Maya na bateria</span>
+            <a class="video__link" href="https://youtu.be/kcu8wCqIHWQ" target="_blank" rel="noopener">Ver no YouTube</a>
+          </figcaption>
+        </figure>
+        <figure class="video video--ig">
+          <a class="video__capa" href="https://www.instagram.com/reel/DUQoz8AiEM4/" target="_blank" rel="noopener" aria-label="Ver o vídeo do concerto no Centro Social Padre Ângelo no Instagram (abre numa nova janela)">
+            <img src="fotos/padreangelo/002-g.jpg" alt="" loading="lazy" width="1200" height="1600">
+            <span class="video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+          </a>
+          <figcaption>
+            <span class="video__titulo">Centro Social Padre Ângelo</span>
+            <span class="video__info">Perafita, 2026</span>
+            <a class="video__link" href="https://www.instagram.com/reel/DUQoz8AiEM4/" target="_blank" rel="noopener">Ver no Instagram</a>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONVIDADOS -->
+  <section class="convidados" id="convidados">
+    <div class="in">
+      <h2 class="titulo">Quem partilhou o palco connosco</h2>
+      <div class="convidados__grelha">
+        <div class="grupo">
+          <h3>Músicos e professores</h3>
+          <ul class="pessoas">
+            <li><span class="pessoa">Tiago Moreira</span><span class="papel">Violino</span></li>
+            <li><span class="pessoa">Hélder Barbosa</span><span class="papel">Clarinete</span></li>
+            <li><span class="pessoa">Paulo Oliveira</span><span class="papel">Piano</span></li>
+            <li><span class="pessoa">Francisco Silva</span><span class="papel">Trompete</span></li>
+            <li><span class="pessoa">Filipe Roriz</span><span class="papel">Violoncelo</span></li>
+          </ul>
+          <p class="nota">Atuações a solo e palco partilhado com os jovens músicos, tornando cada concerto numa experiência artística ainda mais rica.</p>
+        </div>
+        <div class="grupo">
+          <h3>Vozes da comunicação</h3>
+          <ul class="pessoas">
+            <li><span class="pessoa">Fernando Alvim</span><span class="papel">Locução</span></li>
+            <li><span class="pessoa">Diogo Beja</span><span class="papel">Locução</span></li>
+          </ul>
+          <p class="nota">Associaram-se ao projeto de forma voluntária e a título gracioso, oferecendo a sua voz a momentos especiais com locuções criadas para alguns dos concertos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section class="galeria" id="galeria">
+    <div class="in">
+      <h2 class="titulo">Galeria</h2>
+      <div class="filtros" role="group" aria-label="Filtrar fotografias por concerto" id="filtros"></div>
+      <ul class="mosaico" id="mosaico"></ul>
+      <button class="btn btn--escuro mais" id="mais" type="button">Mostrar mais fotografias</button>
+    </div>
+  </section>
+
+  <!-- PARCEIROS -->
+  <section class="parceiros" aria-labelledby="parceiros-t">
+    <div class="in parceiros__in">
+      <h2 id="parceiros-t" class="titulo titulo--pequeno">Com o apoio de</h2>
+      <ul class="parceiros__lista">
+        <li><a href="https://notaveistalentos.com" target="_blank" rel="noopener">Associação Cultural<br>Notáveis Talentos</a></li>
+        <li><span>Escola de Música<br>de Lavra</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- CONTACTOS -->
+  <section class="contactos" id="contactos">
+    <div class="in contactos__in">
+      <div class="contactos__texto">
+        <h2 class="titulo">Convidar a Camerata</h2>
+        <p>Gostava de levar a Camerata Virtuosa à sua instituição, festa ou evento, ou de apoiar o projeto? Escreva-nos ou ligue-nos.</p>
+        <div class="contactos__acoes"><a class="btn btn--escuro" href="mailto:cameratavirtuosa@gmail.com">Enviar email</a></div>
+      </div>
+      <dl class="contactos__dados">
+        <div><dt>Email</dt><dd><a href="mailto:cameratavirtuosa@gmail.com">cameratavirtuosa@gmail.com</a></dd></div>
+        <div><dt>Telefone</dt><dd><a href="tel:+351965123015">965 123 015</a><small class="nota-chamada">Chamada para a rede móvel nacional</small></dd></div>
+        <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/camerata.virtuosa/" target="_blank" rel="noopener">@camerata.virtuosa</a></dd></div>
+        <div><dt>Organização</dt><dd><a href="https://notaveistalentos.com" target="_blank" rel="noopener">Associação Cultural Notáveis Talentos</a></dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <div class="in rodape__in">
+    <span class="marca__txt marca__txt--claro">Camerata Virtu<span class="marca__o" aria-hidden="true"></span>sa</span>
+    <p>Um projeto da Associação Cultural Notáveis Talentos</p>
+    <p><a href="https://www.instagram.com/camerata.virtuosa/" target="_blank" rel="noopener">Instagram</a></p>
+    <p>© <span id="ano">2026</span> Camerata Virtuosa</p>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<dialog class="caixa" id="caixa" aria-label="Fotografia ampliada">
+  <figure class="caixa__fig" id="caixa-fig">
+    <figcaption id="caixa-leg"></figcaption>
+  </figure>
+  <button class="caixa__btn caixa__fechar" id="caixa-fechar" type="button" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="caixa__btn caixa__ant" id="caixa-ant" type="button" aria-label="Fotografia anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button class="caixa__btn caixa__seg" id="caixa-seg" type="button" aria-label="Fotografia seguinte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</dialog>
+
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
