@@ -81,28 +81,15 @@
   }
 
   function legenda(c) { return c.titulo + ', ' + c.dataTexto; }
-  /* Descrição da fotografia (alt) para leitores de ecrã e motores de pesquisa */
-  function descricao(c, n) { return 'Camerata Virtuosa em concerto: ' + c.titulo + ', ' + c.dataTexto + ' (fotografia ' + n + ' de ' + c.fotos.length + ')'; }
+  var descricao = window.CVmodelo.descricao;
 
   /* Concert timeline */
   var percurso = $('#percurso');
-  CV.concertos.forEach(function (c) {
-    var li = document.createElement('li');
-    li.className = 'concerto';
-    var fotos = c.destaque.map(function (i) {
-      var f = c.fotos[i];
-      return '<button type="button" data-c="' + c.id + '" data-i="' + i + '" aria-label="Ampliar fotografia de ' + c.titulo + '">' +
-        '<img src="fotos/' + c.id + '/' + f[0] + '-p.jpg" alt="' + descricao(c, i + 1) + '" loading="lazy" width="' + f[1] + '" height="' + f[2] + '"></button>';
-    }).join('');
-    li.innerHTML =
-      '<div class="concerto__data"><span class="concerto__dia">' + c.dia + '</span><span class="concerto__mes">' + c.mes + '</span></div>' +
-      '<div class="concerto__info">' +
-        '<h3>' + c.titulo + '</h3><p>' + c.texto + '</p>' +
-        '<button type="button" class="concerto__ver" data-filtro="' + c.id + '">Ver as ' + c.fotos.length + ' fotografias</button>' +
-      '</div>' +
-      '<div class="concerto__fotos' + (c.destaque.length === 2 ? ' concerto__fotos--2' : '') + '">' + fotos + '</div>';
-    percurso.appendChild(li);
-  });
+  /* Os concertos vêm escritos no index.html (scripts/concertos.js).
+     Se a lista não bater certo com dados.js, é refeita aqui. */
+  if (percurso.querySelectorAll('li.concerto').length !== CV.concertos.length) {
+    percurso.innerHTML = CV.concertos.map(window.CVmodelo.htmlConcerto).join('');
+  }
   percurso.addEventListener('click', function (e) {
     var b = e.target.closest('button');
     if (!b) return;
