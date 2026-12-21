@@ -17,4 +17,4 @@ Cada commit no ramo `main` é publicado automaticamente pela Cloudflare (Workers
 
 1. Editar `public/dados.js` (e pôr as fotografias em `public/fotos/<id>/`).
 2. Correr `node scripts/concertos.js`, que escreve os concertos no `index.html` (para o Google os ver sem JavaScript).
-   A Cloudflare corre este comando em cada publicação, por isso esquecer este passo não parte nada.
+   O `wrangler deploy` corre este comando em cada publicação (`build` no `wrangler.jsonc`), por isso esquecer este passo não parte nada.

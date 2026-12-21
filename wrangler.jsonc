@@ -2,5 +2,7 @@
   // Worker "dawn-term-2426" serve o site cameratavirtuosa.pt só com ficheiros estáticos.
   "name": "dawn-term-2426",
   "compatibility_date": "2026-10-14",
+  // Antes de cada publicação, escreve os concertos de dados.js no index.html.
+  "build": { "command": "node scripts/concertos.js" },
   "assets": { "directory": "./public" }
 }
