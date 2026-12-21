@@ -70,8 +70,8 @@
 
   /* Photo list */
   var todas = [], porConcerto = CV.concertos.map(function (c) {
-    return c.fotos.map(function (f) {
-      return { c: c, src: 'fotos/' + c.id + '/' + f[0] + '-g.jpg', mini: 'fotos/' + c.id + '/' + f[0] + '-p.jpg', w: f[1], h: f[2] };
+    return c.fotos.map(function (f, n) {
+      return { c: c, src: 'fotos/' + c.id + '/' + f[0] + '-g.jpg', mini: 'fotos/' + c.id + '/' + f[0] + '-p.jpg', w: f[1], h: f[2], n: n + 1 };
     });
   });
   /* "Todas" alterna entre concertos para mostrar a variedade de palcos */
@@ -81,6 +81,8 @@
   }
 
   function legenda(c) { return c.titulo + ', ' + c.dataTexto; }
+  /* Descrição da fotografia (alt) para leitores de ecrã e motores de pesquisa */
+  function descricao(c, n) { return 'Camerata Virtuosa em concerto: ' + c.titulo + ', ' + c.dataTexto + ' (fotografia ' + n + ' de ' + c.fotos.length + ')'; }
 
   /* Concert timeline */
   var percurso = $('#percurso');
@@ -90,7 +92,7 @@
     var fotos = c.destaque.map(function (i) {
       var f = c.fotos[i];
       return '<button type="button" data-c="' + c.id + '" data-i="' + i + '" aria-label="Ampliar fotografia de ' + c.titulo + '">' +
-        '<img src="fotos/' + c.id + '/' + f[0] + '-p.jpg" alt="" loading="lazy" width="' + f[1] + '" height="' + f[2] + '"></button>';
+        '<img src="fotos/' + c.id + '/' + f[0] + '-p.jpg" alt="' + descricao(c, i + 1) + '" loading="lazy" width="' + f[1] + '" height="' + f[2] + '"></button>';
     }).join('');
     li.innerHTML =
       '<div class="concerto__data"><span class="concerto__dia">' + c.dia + '</span><span class="concerto__mes">' + c.mes + '</span></div>' +
@@ -134,7 +136,7 @@
     listaAtual = filtroAtual === 'todas' ? todas : todas.filter(function (f) { return f.c.id === filtroAtual; });
     mosaico.innerHTML = listaAtual.slice(0, visiveis).map(function (f, i) {
       return '<li><button type="button" data-i="' + i + '" aria-label="Ampliar fotografia: ' + legenda(f.c) + '">' +
-        '<img src="' + f.mini + '" alt="" loading="lazy" width="' + f.w + '" height="' + f.h + '"></button></li>';
+        '<img src="' + f.mini + '" alt="' + descricao(f.c, f.n) + '" loading="lazy" width="' + f.w + '" height="' + f.h + '"></button></li>';
     }).join('');
     mais.hidden = visiveis >= listaAtual.length;
   }
@@ -151,7 +153,7 @@
   function mostrar() {
     var f = lista[idx];
     img.src = f.src; img.width = f.w; img.height = f.h;
-    img.alt = 'Fotografia do concerto: ' + legenda(f.c);
+    img.alt = descricao(f.c, f.n);
     leg.textContent = legenda(f.c) + '  ·  ' + (idx + 1) + ' de ' + lista.length;
     [lista[idx + 1], lista[idx - 1]].forEach(function (p) { if (p) { var pre = new Image(); pre.src = p.src; } });
   }
