@@ -8,3 +8,5 @@ Site estático de uma página, só em português. Tudo o que é publicado está 
 - `public/fotos/`, `public/fontes/` — imagens e fontes
 
 Publicado na Cloudflare como o Worker `dawn-term-2426` (só ficheiros estáticos, configurado em `wrangler.jsonc`).
+
+Cada commit no ramo `main` é publicado automaticamente pela Cloudflare (Workers Builds, `npx wrangler deploy`).
